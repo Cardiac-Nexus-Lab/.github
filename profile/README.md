@@ -10,12 +10,12 @@ We believe predictive healthcare tools only earn trust when clinicians can see *
 
 | Stage | Modality | Status |
 | --- | --- | --- |
-| 1 | ECG (12-lead, PTB-XL) | 🟢 In progress — baseline + multi-label classification |
-| 2 | ECG explainability (Integrated Gradients) | ⚪ Planned |
-| 3 | EHR / tabular clinical data | ⚪ Planned |
-| 4 | Cardiac MRI | ⚪ Planned |
-| 5 | Multimodal fusion (cross-attention) | ⚪ Planned |
-| 6 | Web-based inference demo | ⚪ Planned |
+| 1 | ECG (12-lead, PTB-XL) | ✅ Done |
+| 2 | ECG explainability (Integrated Gradients) | ✅ Done |
+| 3 | EHR / tabular clinical data | ✅ Done |
+| 4 | Cardiac MRI | ✅ Done |
+| 5 | Multimodal fusion (cross-attention) | ✅ Done |
+| 6 | Web-based inference demo | ✅ Done |
 
 We are deliberately sequencing this: each modality is validated on its own, with real metrics and real interpretability, before being fused with the next. No stage is skipped for the sake of scope.
 
@@ -34,4 +34,4 @@ We are deliberately sequencing this: each modality is validated on its own, with
 
 ## Status
 
-This project is in active early-stage research. Follow progress in [nexus-ai-engine](https://github.com/Cardiac-Nexus-Lab/nexus-ai-engine) and [nexus-research-docs](https://github.com/Cardiac-Nexus-Lab/nexus-research-docs).
+All six stages are built, and the web demo is live at <https://cardiac-nexus.vercel.app>. Follow progress in [nexus-ai-engine](https://github.com/Cardiac-Nexus-Lab/nexus-ai-engine) and [nexus-research-docs](https://github.com/Cardiac-Nexus-Lab/nexus-research-docs).
